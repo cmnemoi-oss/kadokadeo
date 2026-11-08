@@ -7,7 +7,9 @@ import { createPinia } from 'pinia'
 import { createApp } from 'vue'
 import VueLazyload from 'vue-lazyload'
 
+import french from '../../lang/fr/site.json'
 import App from './App.vue'
+import { createAppI18n } from './i18n'
 import router from './router'
 
 import('./pixi-tween')
@@ -18,6 +20,7 @@ const app = createApp(App)
 
 app.use(createPinia())
 app.use(router)
+app.use(createAppI18n('fr', { fr: french }))
 app.use(VueLazyload, {
   error: '/gfx/achievements/error.png',
   loading: '/gfx/achievements/loading.png',
