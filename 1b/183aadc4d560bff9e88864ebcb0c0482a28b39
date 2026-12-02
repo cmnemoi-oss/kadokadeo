@@ -1,5 +1,6 @@
 resources/lang/en/site.json
   s_bdee25dbb283eb::t_810b6972e7b47c 23-32,91-98,101-124,132-272
+  s_bdee25dbb283eb::t_cd40b1ebfe1474 16-22,33-90,99-100,125-131
 ---
 {
   "schema_version": "authorship/3.0.0",
