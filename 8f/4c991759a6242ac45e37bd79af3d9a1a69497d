@@ -1,9 +1,12 @@
 resources/hx/games/kanjisadventure/Ent.hx
   s_bdee25dbb283eb::t_1d6e42b26944aa 277
+  s_bdee25dbb283eb::t_c80deba88daf59 277
 resources/lang/en/games/kanjisadventure.json
   s_bdee25dbb283eb::t_4656dec97cd474 91-92
+  s_bdee25dbb283eb::t_a251a89207d21c 91-92
 resources/lang/fr/games/kanjisadventure.json
   s_bdee25dbb283eb::t_da21487bf68545 91-92
+  s_bdee25dbb283eb::t_5c5f23bd0f2abf 91-92
 ---
 {
   "schema_version": "authorship/3.0.0",
