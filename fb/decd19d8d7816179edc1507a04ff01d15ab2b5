@@ -1,0 +1,35 @@
+.opencode/skills/determinism/SKILL.md
+  s_bdee25dbb283eb::t_02f3953a5494f4 69-72
+app/Console/Commands/CompareReplays.php
+  s_bdee25dbb283eb::t_df5c921bef7301 26,53-58,177,214-216
+resources/js/composables/useGame.js
+  s_bdee25dbb283eb::t_aeb6c781b9e624 4,14-19,171-173
+resources/js/i18n/catalogs.js
+  s_bdee25dbb283eb::t_2f8f70e42675d1 4,39-42,47-52
+resources/js/i18n/catalogs.spec.js
+  s_bdee25dbb283eb::t_3bbb1d38ddc007 3,22-31
+resources/js/i18n/pseudoLocale.js
+  s_bdee25dbb283eb::t_f0fddf32e92ca6 1-18
+resources/js/i18n/pseudoLocale.spec.js
+  s_bdee25dbb283eb::t_e1e368de8c5dc9 1-44
+resources/js/replay-verifier/verify.mjs
+  s_bdee25dbb283eb::t_dcc949db509742 9,23,44-50,71,82
+tests/Feature/CompareReplaysTest.php
+  s_bdee25dbb283eb::t_bb54835f60824a 154-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fbdecd19d8d7816179edc1507a04ff01d15ab2b5",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
