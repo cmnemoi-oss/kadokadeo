@@ -1,0 +1,41 @@
+app/Http/Middleware/UseLanguageOfThePlayer.php
+  s_bdee25dbb283eb::t_10d5e385176b37 1-19
+app/Support/LocaleResolver.php
+  s_bdee25dbb283eb::t_851f0afac0b478 11-12
+bootstrap/app.php
+  s_bdee25dbb283eb::t_6fa17590f7866c 6,27
+config/app.php
+  s_bdee25dbb283eb::t_a7af8600bdabf3 81,83
+resources/lang/en/server.json
+  s_bdee25dbb283eb::t_c30f3ad8afab61 1
+resources/lang/en/server.php
+  s_bdee25dbb283eb::t_d5c9d43160620b 1-5
+resources/lang/fr/server.json
+  s_bdee25dbb283eb::t_f5c28b48295b17 1
+resources/lang/fr/server.php
+  s_bdee25dbb283eb::t_a71914b99fb43a 1-5
+resources/lang/fr/validation.php
+  s_bdee25dbb283eb::t_33ac28ead10d06 1-37
+scripts/lint-i18n.mjs
+  s_bdee25dbb283eb::t_bb3ddfda9f4eb2 12,82-115,192-199,202,204-205
+scripts/lint-i18n.test.mjs
+  s_bdee25dbb283eb::t_22902c839eedbf 9-10,68-119
+tests/Feature/ServerLanguageTest.php
+  s_bdee25dbb283eb::t_77e60876762a9e 1-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cbdc541d20fcfb8d562c9d4931abad968d4d682a",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
