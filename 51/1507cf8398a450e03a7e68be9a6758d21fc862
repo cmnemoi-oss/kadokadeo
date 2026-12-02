@@ -1,0 +1,21 @@
+scripts/lint-i18n.mjs
+  s_bdee25dbb283eb::t_c3a51fa32b2a3b 3,33,43-47,65-80,119-120,124-146,158,160-161
+scripts/lint-i18n.test.mjs
+  s_bdee25dbb283eb::t_7c448381a8b417 5-12,32-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "511507cf8398a450e03a7e68be9a6758d21fc862",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "unknown"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
