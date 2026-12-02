@@ -1,0 +1,31 @@
+resources/js/composables/useGame.js
+  s_bdee25dbb283eb::t_f4c3d9e034bdfc 4-5,9-13,157-170,199
+resources/js/i18n/catalogs.js
+  s_bdee25dbb283eb::t_052ee50d41fb84 1-41
+resources/js/i18n/catalogs.spec.js
+  s_bdee25dbb283eb::t_839f88e90d6d69 1-144
+resources/js/i18n/index.js
+  s_bdee25dbb283eb::t_8fa62782b12869 7
+resources/js/main.js
+  s_bdee25dbb283eb::t_d237e11d0d7bfb 13-14,25-27,36-39
+tests/hx/I18nTest.hx
+  s_bdee25dbb283eb::t_fec8ecdc09f86d 17-18,49-50
+tests/hx/i18n.hxml
+  s_bdee25dbb283eb::t_ff1a99cb6abd14 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ae57b9bb84d3f30e10d743a17e7eaea2a23a5fb7",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
