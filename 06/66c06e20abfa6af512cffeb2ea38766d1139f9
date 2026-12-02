@@ -1,5 +1,6 @@
 scripts/lint-i18n.test.mjs
   s_bdee25dbb283eb::t_73d75037c43a82 26-27
+  s_bdee25dbb283eb::t_416e3a06935348 26-27
 ---
 {
   "schema_version": "authorship/3.0.0",
