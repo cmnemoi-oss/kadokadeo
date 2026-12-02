@@ -1,0 +1,23 @@
+resources/hx/lib/kado/I18nMacro.hx
+  s_bdee25dbb283eb::t_d62fa7a77596b0 1-56
+tests/hx/I18nTest.hx
+  s_bdee25dbb283eb::t_deafe0b42b1704 4-6,27-30
+tests/hx/fixtures/texts.json
+  s_bdee25dbb283eb::t_661773fe8f5716 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fadde7004e81300d34a4bedebe532c8ffb43e48b",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "unknown"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
