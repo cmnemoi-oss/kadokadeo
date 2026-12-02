@@ -1,0 +1,23 @@
+resources/js/pages/games/index.vue
+  s_bdee25dbb283eb::t_9ee1418257adc5 4-5,12-17,56
+resources/lang/en/site.json
+  s_bdee25dbb283eb::t_237bea6a8d036c 392-393
+resources/lang/fr/site.json
+  s_bdee25dbb283eb::t_93b2cc089fffc3 392-393
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d5f713df02fecae6404ed80ce4d960a58e7067e7",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
