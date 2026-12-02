@@ -1,0 +1,20 @@
+resources/hx/games/tubulo/Game.hx
+  s_bdee25dbb283eb::t_7df6d3ef06e6d0 507
+  s_bdee25dbb283eb::t_ef3d1d29849060 507
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cdd990e913fcea999d092f0c0737bf07c820c1e7",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
