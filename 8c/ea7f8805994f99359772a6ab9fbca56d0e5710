@@ -1,0 +1,63 @@
+resources/hx/games/kavern/Game.hx
+  s_bdee25dbb283eb::t_16325345369ff0 313
+resources/hx/games/autrement/Game.hx
+  s_bdee25dbb283eb::t_399f5aaeba39a5 42
+resources/hx/games/autrement/Lang.hx
+  s_bdee25dbb283eb::t_c21509b00e0309 1-5
+resources/hx/games/brutalteenagecrisis/Fx.hx
+  s_bdee25dbb283eb::t_ae5734624c7bc6 299
+resources/hx/games/brutalteenagecrisis/Lang.hx
+  s_bdee25dbb283eb::t_d0e5182330016b 1-5
+resources/hx/games/brutalteenagecrisis/en/it/SuperPower.hx
+  s_bdee25dbb283eb::t_5d278ebc7eb2a3 15
+resources/hx/games/f1champion/Game.hx
+  s_bdee25dbb283eb::t_0efb2e192b04fc 191
+resources/hx/games/f1champion/Lang.hx
+  s_bdee25dbb283eb::t_b6b60bd4910404 1-5
+resources/hx/games/interwheel/Game.hx
+  s_bdee25dbb283eb::t_b6e1c8b56e126f 349
+resources/hx/games/interwheel/Lang.hx
+  s_bdee25dbb283eb::t_f58464f372ec99 1-5
+resources/hx/games/kavern/Lang.hx
+  s_bdee25dbb283eb::t_5567f653026dc7 1-5
+resources/hx/games/pioupiou/Game.hx
+  s_bdee25dbb283eb::t_8ecb5a3241da94 102
+resources/hx/games/pioupiou/Lang.hx
+  s_bdee25dbb283eb::t_4cd685899f6226 1-5
+resources/hx/games/travoltax/Common.hx
+  s_bdee25dbb283eb::t_d2cb30a35c9fa3 118,120-136
+resources/hx/games/travoltax/Game.hx
+  s_bdee25dbb283eb::t_14572ad02955e9 596
+resources/hx/games/travoltax/Lang.hx
+  s_bdee25dbb283eb::t_8d04ee20f9085b 1-5
+resources/lang/fr/games/autrement.json
+  s_bdee25dbb283eb::t_e1c2e4e162ed96 1-3
+resources/lang/fr/games/brutalteenagecrisis.json
+  s_bdee25dbb283eb::t_049bf46f889fe8 1-4
+resources/lang/fr/games/f1champion.json
+  s_bdee25dbb283eb::t_4216ed4bb192be 1-3
+resources/lang/fr/games/interwheel.json
+  s_bdee25dbb283eb::t_2d8052604dd3e3 1-3
+resources/lang/fr/games/kavern.json
+  s_bdee25dbb283eb::t_556002a970cf69 1-3
+resources/lang/fr/games/pioupiou.json
+  s_bdee25dbb283eb::t_d48d967490a3a5 1-3
+resources/lang/fr/games/travoltax.json
+  s_bdee25dbb283eb::t_21da66254a337c 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8cea7f8805994f99359772a6ab9fbca56d0e5710",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
