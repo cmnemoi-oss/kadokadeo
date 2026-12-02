@@ -1,0 +1,47 @@
+app/Enums/LocalePreference.php
+  s_bdee25dbb283eb::t_b6a0afa8807b41 1-11
+app/Filament/Pages/ManageSiteSettings.php
+  s_bdee25dbb283eb::t_30600c32d98153 79-81
+app/Http/Controllers/Api/UserPreferenceController.php
+  s_bdee25dbb283eb::t_8ac7d4ef726d44 5,11,39-49
+app/Http/Controllers/LoginController.php
+  s_bdee25dbb283eb::t_e28cbeb8ac3b7c 9,145-149
+app/Http/Resources/UserResource.php
+  s_bdee25dbb283eb::t_93f006f2de986f 33-34
+app/Models/User.php
+  s_bdee25dbb283eb::t_db19b1c24e63fa 8,22,37-40,60
+app/Settings/SiteSettings.php
+  s_bdee25dbb283eb::t_4b7fb52c2c7582 45-47
+app/Support/LocaleResolver.php
+  s_bdee25dbb283eb::t_5d70e68146461c 1-81
+bootstrap/app.php
+  s_bdee25dbb283eb::t_b48c89b2813202 6,31
+database/migrations/2026_11_08_000001_add_locale_to_users_table.php
+  s_bdee25dbb283eb::t_a3661a465aed4e 1-23
+database/settings/2026_11_08_000000_add_i18n_enabled_setting.php
+  s_bdee25dbb283eb::t_17199a20fac9ea 1-17
+resources/views/layouts/default.blade.php
+  s_bdee25dbb283eb::t_4488aa0fbb93a9 2,11-13
+routes/api.php
+  s_bdee25dbb283eb::t_92573bc08bb4fb 80
+tests/Feature/LocalePreferenceTest.php
+  s_bdee25dbb283eb::t_5b6ed1a30fd50f 1-163
+tests/Unit/LocaleResolverTest.php
+  s_bdee25dbb283eb::t_5cf60f8c8ec91d 1-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3753a6a78478e7b092487dc872085cd220b287b3",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "unknown"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
