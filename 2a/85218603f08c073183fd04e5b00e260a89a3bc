@@ -1,9 +1,12 @@
 resources/js/components/message/Announcement.vue
   s_bdee25dbb283eb::t_0a287ae4163ef2 8,41
+  s_bdee25dbb283eb::t_2753ce3430b84d 8,41
 resources/js/i18n/locale.js
   s_bdee25dbb283eb::t_d308cd7d486fc8 8-10
+  s_bdee25dbb283eb::t_0e0a8c84d86ba2 8-10
 resources/js/i18n/locale.spec.js
   s_bdee25dbb283eb::t_51fbe38aa8e728 3,66-77
+  s_bdee25dbb283eb::t_05e7834cdd43ca 3,66-77
 ---
 {
   "schema_version": "authorship/3.0.0",
