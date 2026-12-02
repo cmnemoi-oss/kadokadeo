@@ -1,0 +1,21 @@
+resources/lang/en/kado.json
+  s_bdee25dbb283eb::t_9554a274cae1c9 6-7
+resources/lang/en/site.json
+  s_bdee25dbb283eb::t_e81983e834fef5 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "524673a587d8d80b9a754c9538137334e7cfd3d2",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
