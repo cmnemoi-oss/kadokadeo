@@ -1,0 +1,21 @@
+resources/hx/games/mel/Text.hx
+  s_bdee25dbb283eb::t_5efd28598bc063 4-5
+resources/lang/fr/games/mel.json
+  s_bdee25dbb283eb::t_b2131673f5655d 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d1850f8b9f7d2d89b63db0f7273cf9d7d614bc80",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
