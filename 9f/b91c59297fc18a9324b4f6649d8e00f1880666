@@ -1,0 +1,61 @@
+eslint.config.js
+  s_bdee25dbb283eb::t_b8dd663cd6c237 25-26,41-51,57,158
+resources/js/components/games/DailyGameBlock.vue
+  s_bdee25dbb283eb::t_370bf1cc5e3671 16,27-33,35,37,40
+resources/js/components/games/DailyGameSide.vue
+  s_bdee25dbb283eb::t_14e1b9eb4c76f1 4-5,16-18,28,31,38,41,43,48,51-55,57
+resources/js/components/games/DailyStandingsTable.vue
+  s_bdee25dbb283eb::t_f28b7b12e2fcc1 14-16
+resources/js/components/games/GameControls.vue
+  s_bdee25dbb283eb::t_518b3a0205109b 2-3,9-23,52-53
+resources/js/components/games/GamePlayer.vue
+  s_bdee25dbb283eb::t_847c87c50cdcea 78,91,97,106-107,123,128,130-131
+resources/js/components/games/GameScoreTable.vue
+  s_bdee25dbb283eb::t_f5c9808b2e09ba 15-19
+resources/js/components/games/GameScript.vue
+  s_bdee25dbb283eb::t_6513ae37c964ca 2-3,53,57,64,87,172-173,180,187,195,226
+resources/js/components/games/GameSide.vue
+  s_bdee25dbb283eb::t_28e8a2d5ce89c3 4-5,31,34,37,41,45,54,57,121-124,140,143,150,164-166,178,183-184,190,213,216,220,227,230
+resources/js/components/nav/Kalendrier.vue
+  s_bdee25dbb283eb::t_5a9148dbfad47d 2-3,15-16,18,40,42,47-48,52,58-59,64-65,71-72,77-78,83,89
+resources/js/components/nav/Navbar.vue
+  s_bdee25dbb283eb::t_9e00bae280e62c 13,18,23
+resources/js/components/nav/Pagination.vue
+  s_bdee25dbb283eb::t_da7f3acdd1ff76 21,24-25,33-34
+resources/js/components/nav/Starbar.vue
+  s_bdee25dbb283eb::t_62948da70c6a5e 9,13,17,21
+resources/js/components/nav/TopBar.vue
+  s_bdee25dbb283eb::t_4b545107a470f7 2,15-26,53,72-73,80,82,86,90,96,100
+resources/js/components/profile/LastPeriod.vue
+  s_bdee25dbb283eb::t_70c523464fc788 7,9,42-44,47-54,63,65,67,72,74,77-130,132,134,137,142-146,151,154,160,162,166-169,178,184,187
+resources/js/pages/games/daily.vue
+  s_bdee25dbb283eb::t_1a7845fbc11a58 33
+resources/js/pages/games/index.vue
+  s_bdee25dbb283eb::t_38636e316da37c 46,60,67,73,78,88
+resources/js/pages/games/ranking.vue
+  s_bdee25dbb283eb::t_71657b3d74a3cd 29,33,35,39,53
+resources/js/pages/games/records.vue
+  s_bdee25dbb283eb::t_43fe1fb444dac0 79-80,85,89-90,95,106,112,153,156,161
+resources/js/pages/games/show.vue
+  s_bdee25dbb283eb::t_fcf2191ab2136c 2,24,26,31
+resources/js/pages/profile/show.vue
+  s_bdee25dbb283eb::t_52f1f984feef16 131-133,138-139,142,153,161,164,208,217,224,229,234,239,251-252,275,302,313,323-325,330-333,368,373
+resources/lang/fr/site.json
+  s_bdee25dbb283eb::t_64fb76da37ea6d 32-44,285-470
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9fb91c59297fc18a9324b4f6649d8e00f1880666",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
