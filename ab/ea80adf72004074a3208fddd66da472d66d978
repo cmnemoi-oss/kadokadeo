@@ -1,0 +1,29 @@
+resources/hx/lib/kado/EndScene.hx
+  s_bdee25dbb283eb::t_4b42a866df2c01 96,122,213,223,288
+resources/hx/lib/kado/Texts.hx
+  s_bdee25dbb283eb::t_2a6f29e7ea5d48 1-5
+resources/lang/de/kado.json
+  s_bdee25dbb283eb::t_48bd60b92f2c17 1-6
+resources/lang/en/kado.json
+  s_bdee25dbb283eb::t_ddbddbf63b404a 1-7
+resources/lang/es/kado.json
+  s_bdee25dbb283eb::t_8b9e4aec42c915 1-6
+resources/lang/fr/kado.json
+  s_bdee25dbb283eb::t_9b7fcf8857b091 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "abea80adf72004074a3208fddd66da472d66d978",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "unknown"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
