@@ -1,0 +1,23 @@
+resources/hx/games/kanjisadventure/Ent.hx
+  s_bdee25dbb283eb::t_1d6e42b26944aa 277
+resources/lang/en/games/kanjisadventure.json
+  s_bdee25dbb283eb::t_4656dec97cd474 91-92
+resources/lang/fr/games/kanjisadventure.json
+  s_bdee25dbb283eb::t_da21487bf68545 91-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f4c991759a6242ac45e37bd79af3d9a1a69497d",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
