@@ -1,45 +1,71 @@
 resources/js/components/KadoAchievementBanner.vue
   s_bdee25dbb283eb::t_afba789deaadbf 9-10,104,110
+  s_bdee25dbb283eb::t_2de69dafe77a32 9-10,104,110
 resources/js/components/KadoToasts.vue
   s_bdee25dbb283eb::t_7d3c423813097f 36
+  s_bdee25dbb283eb::t_2de69dafe77a32 36
 resources/js/components/marktwin/Editor.vue
   s_bdee25dbb283eb::t_2b50a2c755c625 47,68-69
+  s_bdee25dbb283eb::t_2de69dafe77a32 47,68-69
 resources/js/components/message/PendingRuns.vue
   s_bdee25dbb283eb::t_bbbc99e24c1a5f 6,19,39,48,55,61,63-64,72
+  s_bdee25dbb283eb::t_2de69dafe77a32 6,19,39,61,63-64,72
+  s_bdee25dbb283eb::t_3a0436faa313ee 48,55
 resources/js/components/notifications/List.vue
   s_bdee25dbb283eb::t_a5325503a789b3 4,41,59,67,73-74,87,91,93
+  s_bdee25dbb283eb::t_2de69dafe77a32 4,41,59,67,73-74,87,91,93
 resources/js/i18n/index.js
   s_bdee25dbb283eb::t_a5c252ab21d052 20-29,43-44
+  s_bdee25dbb283eb::t_2de69dafe77a32 20-22,27-29,43-44
+  s_bdee25dbb283eb::t_3a0436faa313ee 23-26
 resources/js/i18n/index.spec.js
   s_bdee25dbb283eb::t_c5dbb4bf0e46b8 6,67-73
+  s_bdee25dbb283eb::t_a5d06c3a7b352e 6,67-72
+  s_bdee25dbb283eb::t_78140b79abeeef 73
 resources/js/layouts/default.vue
   s_bdee25dbb283eb::t_08d681dd0b54c3 22,63-64
+  s_bdee25dbb283eb::t_2de69dafe77a32 22,63-64
 resources/js/pages/bestsScores.vue
   s_bdee25dbb283eb::t_b313d4a3376d55 15,17-18,23-25
+  s_bdee25dbb283eb::t_2de69dafe77a32 15,17-18,23-25
 resources/js/pages/forum/index.vue
   s_bdee25dbb283eb::t_fceb4cc47f1d60 34-35,41
+  s_bdee25dbb283eb::t_2de69dafe77a32 34-35,41
 resources/js/pages/forum/section.vue
   s_bdee25dbb283eb::t_ea06721ad34364 45,51,62
+  s_bdee25dbb283eb::t_2de69dafe77a32 45,51,62
 resources/js/pages/forum/thread.vue
   s_bdee25dbb283eb::t_a3aed0b1a24d3f 66-67,85,87
+  s_bdee25dbb283eb::t_2de69dafe77a32 66-67,85,87
 resources/js/pages/loginCallback.vue
   s_bdee25dbb283eb::t_b501aae2c6842a 23
+  s_bdee25dbb283eb::t_2de69dafe77a32 23
 resources/js/stores/league.js
   s_bdee25dbb283eb::t_56ba54540b4576 3-4,9,16,23,30,37
+  s_bdee25dbb283eb::t_2de69dafe77a32 3-4,9,16,23,30,37
 scripts/lint-i18n.mjs
   s_bdee25dbb283eb::t_c2e838cb90c29e 133
+  s_bdee25dbb283eb::t_9fdae6f24883ad 133
 scripts/lint-i18n.test.mjs
   s_bdee25dbb283eb::t_7034393b59c886 216-219
+  s_bdee25dbb283eb::t_01849d26206454 216-219
 eslint.config.js
   s_bdee25dbb283eb::t_1797d362e52a0a 23-35,121-128,136
+  s_bdee25dbb283eb::t_3a0436faa313ee 32-33,121-128,136
+  s_bdee25dbb283eb::t_2de69dafe77a32 23-31,34-35
 resources/js/composables/useNotifications.js
   s_bdee25dbb283eb::t_5c9d68aa2e68cd 2,10,12,15,17,21-22,25,27,29,31
+  s_bdee25dbb283eb::t_2de69dafe77a32 2,10,12,15,17,21-22,25,27,29,31
 resources/js/stores/messages.js
   s_bdee25dbb283eb::t_b40efa59e89597 7,43-44
+  s_bdee25dbb283eb::t_2de69dafe77a32 7,43-44
 resources/lang/fr/site.json
   s_bdee25dbb283eb::t_3dccecc820fac9 16-92
+  s_bdee25dbb283eb::t_2de69dafe77a32 16-41,47-92
+  s_bdee25dbb283eb::t_3a0436faa313ee 42-46
 scripts/eslint-i18n.test.mjs
   s_bdee25dbb283eb::t_4d9bf0747bd3c8 49-56
+  s_bdee25dbb283eb::t_3a0436faa313ee 49-56
 ---
 {
   "schema_version": "authorship/3.0.0",
