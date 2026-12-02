@@ -1,0 +1,25 @@
+resources/hx/lib/kado/StartScene.hx
+  s_bdee25dbb283eb::t_ca6bdd1bbfa69f 52,82,88-89,94,106,108,118
+resources/hx/lib/kado/SubmitPopup.hx
+  s_bdee25dbb283eb::t_17accf4214aca5 28,33,35
+resources/lang/en/kado.json
+  s_bdee25dbb283eb::t_860f02dfc4691d 7-20
+resources/lang/fr/kado.json
+  s_bdee25dbb283eb::t_b94fb8a623486d 7-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2c0a268897aacec7c949fb2f62e9ad477304ba4b",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
