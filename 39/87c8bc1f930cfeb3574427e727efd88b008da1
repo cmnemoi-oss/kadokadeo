@@ -1,7 +1,9 @@
 resources/lang/en/server.json
   s_bdee25dbb283eb::t_e7590f09aeadf0 3-6,8-212
+  s_bdee25dbb283eb::t_e78ca30a2a1381 1-214
 tests/Feature/ServerLanguageTest.php
   s_bdee25dbb283eb::t_57bc33f3006104 96-106
+  s_bdee25dbb283eb::t_e78ca30a2a1381 96-106
 ---
 {
   "schema_version": "authorship/3.0.0",
