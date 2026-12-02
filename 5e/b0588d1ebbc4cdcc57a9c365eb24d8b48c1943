@@ -1,0 +1,71 @@
+resources/js/pages/messages/index.vue
+  s_bdee25dbb283eb::t_b395a053667f1c 3,46
+resources/js/components/account/LanguageSelector.spec.js
+  s_bdee25dbb283eb::t_2a8595f00633b9 1-56
+resources/js/components/account/LanguageSelector.vue
+  s_bdee25dbb283eb::t_80bff5ef48c42b 1-29
+resources/js/components/clan/History.vue
+  s_bdee25dbb283eb::t_25a768791a67a5 2,11,38
+resources/js/components/clan/UnfinishedActions.vue
+  s_bdee25dbb283eb::t_af68231e343066 2,24
+resources/js/components/clan/forum/Message.vue
+  s_bdee25dbb283eb::t_ee1fbca50c53e4 2,33,50,70
+resources/js/components/clan/forum/TopicTable.vue
+  s_bdee25dbb283eb::t_c73716df93dd5d 2,11,43
+resources/js/components/etwin/forum/ThreadTable.vue
+  s_bdee25dbb283eb::t_de1e03d5244526 2-3,10,71
+resources/js/components/message/PendingRuns.vue
+  s_bdee25dbb283eb::t_7307b708328638 6,15
+resources/js/components/nav/TopBar.vue
+  s_bdee25dbb283eb::t_f78c206e3b2737 2,40
+resources/js/components/notifications/List.vue
+  s_bdee25dbb283eb::t_efdda7240f1649 4,48
+resources/js/components/profile/LastPeriod.vue
+  s_bdee25dbb283eb::t_e3e629dd69ad84 7-8,51,69
+resources/js/components/runs/comments/Item.vue
+  s_bdee25dbb283eb::t_9b696c7cd91fe0 2,63,83
+resources/js/composables/helpers.js
+  s_bdee25dbb283eb::t_de578e1c1dca89 1,5
+resources/js/composables/helpers.spec.js
+  s_bdee25dbb283eb::t_60f570ff4167cd 1-32
+resources/js/composables/useAccount.js
+  s_bdee25dbb283eb::t_97d87380af3ebb 15
+resources/js/composables/useEtwinForum.js
+  s_bdee25dbb283eb::t_025fbb01d9087d 1-2,44
+resources/js/i18n/dates.js
+  s_bdee25dbb283eb::t_7185b6b7068d12 1-27
+resources/js/i18n/dates.spec.js
+  s_bdee25dbb283eb::t_14a8e280824dde 1-67
+resources/js/i18n/locale.js
+  s_bdee25dbb283eb::t_2e0bb52ff20c92 1-36
+resources/js/i18n/locale.spec.js
+  s_bdee25dbb283eb::t_6cb5827f537420 1-87
+resources/js/i18n/reload.js
+  s_bdee25dbb283eb::t_a1385191c7ec61 1-2
+resources/js/pages/account.vue
+  s_bdee25dbb283eb::t_027977105a2639 50
+resources/js/pages/login.vue
+  s_bdee25dbb283eb::t_62f32bec20fa68 23
+resources/js/pages/messages/show.vue
+  s_bdee25dbb283eb::t_ff7697dddf1c04 2,34
+resources/js/pages/runs/show.vue
+  s_bdee25dbb283eb::t_9a0fb36d4ea825 2,161
+resources/lang/fr/site.json
+  s_bdee25dbb283eb::t_e70c4e05916e05 10-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5eb0588d1ebbc4cdcc57a9c365eb24d8b48c1943",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
