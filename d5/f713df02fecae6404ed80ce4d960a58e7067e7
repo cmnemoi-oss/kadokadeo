@@ -1,9 +1,12 @@
 resources/js/pages/games/index.vue
   s_bdee25dbb283eb::t_9ee1418257adc5 4-5,12-17,56
+  s_bdee25dbb283eb::t_2f85c3acaec655 4-5,12-17,56
 resources/lang/en/site.json
   s_bdee25dbb283eb::t_237bea6a8d036c 392-393
+  s_bdee25dbb283eb::t_12a702b910e80a 392-393
 resources/lang/fr/site.json
   s_bdee25dbb283eb::t_93b2cc089fffc3 392-393
+  s_bdee25dbb283eb::t_d1f2c6827e1e84 392-393
 ---
 {
   "schema_version": "authorship/3.0.0",
