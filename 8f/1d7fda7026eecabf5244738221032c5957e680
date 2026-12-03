@@ -1,0 +1,24 @@
+resources/js/components/nav/LanguageFlags.spec.js
+  s_bdee25dbb283eb::t_1783556535119c 1-84
+resources/js/components/nav/LanguageFlags.vue
+  s_bdee25dbb283eb::t_774efa411ba8f9 1-38
+  s_bdee25dbb283eb::t_7532591e1883b9 39-41
+resources/js/layouts/default.vue
+  s_bdee25dbb283eb::t_eeee7711815569 40-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f1d7fda7026eecabf5244738221032c5957e680",
+  "prompts": {},
+  "sessions": {
+    "s_bdee25dbb283eb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6a0bf738-17f8-434a-b8c4-c3f05f98fcad",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Charles-Meldhine Madi Mnemoi <icdk5b4zf@relay.firefox.com>"
+    }
+  }
+}
